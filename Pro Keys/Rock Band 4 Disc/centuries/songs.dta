@@ -42,15 +42,15 @@
       )
       (
          'pans'
-         (-1.0 1.0 0.0 -1.0 1.0 -1.0 1.0 -1.0 1.0 -2.5 2.5)
+         (-1.0 1.0 0.0 -1.0 1.0 -1.0 1.0 -1.0 1.0 -2.5 2.5 -1.0 1.0)
       )
       (
          'vols'
-         (-2.2 -2.2 -1.7 -2.2 -2.2 -2.2 -2.2 -1.0 -1.0 -5.2 -5.2)
+         (-2.2 -2.2 -1.7 -2.2 -2.2 -2.2 -2.2 -2.2 -2.2 -5.2 -5.2 -1.0 -1.0)
       )
       (
          'cores'
-         (-1 -1 -1 1 1 -1 -1 -1 -1)
+         (-1 -1 -1 1 1 -1 -1 -1 -1 -1 -1 -1 -1)
       )
 	('vocal_parts' 3)
 	(crowd_channels 9 10)
@@ -90,7 +90,7 @@
    )
    ('genre' 'poprock')
    ('vocal_gender' 'male')
-   ('version' 0)
+   ('version' 30)
    ('format' 4)
    ('album_art' 1)
    ('year_released' 2015)
@@ -109,7 +109,7 @@
    (downloaded TRUE)
    ('base_points' 0)
    (vocal_tonic_note 4)
-   (song_tonality 0)
-   (keys_author "Linos Melendi")
+   (song_tonality 1)
+   (keys_author "Linos Melendi, SonicSBL")
 )
 
