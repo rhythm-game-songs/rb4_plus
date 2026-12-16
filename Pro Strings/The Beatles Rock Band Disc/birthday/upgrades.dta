@@ -1,0 +1,12 @@
+(birthday
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/birthday_plus.mid")
+   (song_id 535)
+   (rank
+      (real_guitar 238)
+      (real_bass 222)
+   )
+   (real_guitar_tuning (0 0 0 0 0 0))
+   (real_bass_tuning (0 0 0 0))
+   ;(tbrb_plus_author JDK)
+)

@@ -1,0 +1,12 @@
+(doyouwanttoknowasecret
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/doyouwanttoknowasecret_plus.mid")
+   (song_id 507)
+   (rank
+      (real_guitar 268)
+      (real_bass 277)
+   )
+   (real_guitar_tuning (0 0 0 0 0 0))
+   (real_bass_tuning (0 0 0 0))
+   ;(tbrb_plus_author JDK)
+)
