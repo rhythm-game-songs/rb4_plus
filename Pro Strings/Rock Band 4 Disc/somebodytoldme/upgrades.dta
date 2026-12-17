@@ -1,11 +1,12 @@
 (somebodytoldme
    (upgrade_version 1)
+   (song_id 5011)
    (midi_file "songs_upgrades/somebodytoldme_plus.mid")
    (rank
       (real_guitar 267)
       (real_bass 325)
    )
-   (real_guitar_tuning (-1 -1 -1 -1 -1 -1))
-   (real_bass_tuning (-1 -1 -1 -1))
+   (real_guitar_tuning (0 0 0 0 0 0))
+   (real_bass_tuning (0 0 0 0))
    ;(strings_author "Ruggy")
 )

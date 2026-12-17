@@ -1,5 +1,6 @@
 (mygodisthesun
    (upgrade_version 1)
+   (song_id 380990074)
    (midi_file "songs_upgrades/mygodisthesun_plus.mid")
    (rank
       (real_guitar 267)

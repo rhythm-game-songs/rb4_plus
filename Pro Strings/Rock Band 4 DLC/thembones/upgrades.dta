@@ -1,11 +1,12 @@
 (thembones
    (upgrade_version 1)
+   (song_id 1020301)
    (midi_file "songs_upgrades/thembones_plus.mid")
    (rank
       (real_guitar 325)
       (real_bass 267)
    )
-   (real_guitar_tuning (-3 -1 -1 -1 -1 -1))
-   (real_bass_tuning (-3 -1 -1 -1))
+   (real_guitar_tuning (-2 0 0 0 0 0))
+   (real_bass_tuning (-2 0 0 0))
    ;(strings_author "SquibbleNibs")
 )

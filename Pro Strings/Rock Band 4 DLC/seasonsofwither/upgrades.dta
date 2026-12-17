@@ -1,5 +1,6 @@
 (seasonsofwither
    (upgrade_version 1)
+   (song_id 1020042)
    (midi_file "songs_upgrades/seasonsofwither_plus.mid")
    (rank
       (real_guitar 208)

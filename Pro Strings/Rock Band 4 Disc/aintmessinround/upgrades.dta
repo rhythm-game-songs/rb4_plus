@@ -1,5 +1,6 @@
 (aintmessinround
    (upgrade_version 1)
+   (song_id 5045)
    (midi_file "songs_upgrades/aintmessinround_plus.mid")
    (rank
       (real_guitar 352)

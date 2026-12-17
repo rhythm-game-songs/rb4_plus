@@ -1,5 +1,6 @@
 (fcpremix
    (upgrade_version 1)
+   (song_id 1020715)
    (midi_file "songs_upgrades/fcpremix_plus.mid")
    (rank
       (real_guitar 390)

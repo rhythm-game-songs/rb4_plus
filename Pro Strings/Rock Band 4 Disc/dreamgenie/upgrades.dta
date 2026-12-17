@@ -1,5 +1,6 @@
 (dreamgenie
    (upgrade_version 1)
+   (song_id 5068)
    (midi_file "songs_upgrades/dreamgenie_plus.mid")
    (rank
       (real_guitar 442)

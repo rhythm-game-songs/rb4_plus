@@ -1,5 +1,6 @@
 (shortskirtlongjacket
    (upgrade_version 1)
+   (song_id 5028)
    (midi_file "songs_upgrades/shortskirtlongjacket_plus.mid")
    (rank
       (real_guitar 208)
