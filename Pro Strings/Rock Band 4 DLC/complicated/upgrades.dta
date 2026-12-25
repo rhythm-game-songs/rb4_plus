@@ -1,0 +1,12 @@
+(complicated
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/complicated_plus.mid")
+   (song_id 1020255)
+   (rank
+      (real_guitar 250)
+      (real_bass 300)
+   )
+   (real_guitar_tuning (0 0 0 0 0 0)) ;
+   (real_bass_tuning (-2 0 0 0)) ;
+   ;(rb3_plus_author CatWithAMustache)
+)
