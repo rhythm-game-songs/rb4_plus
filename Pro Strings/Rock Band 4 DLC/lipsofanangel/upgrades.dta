@@ -1,0 +1,12 @@
+(lipsofanangel
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/lipsofanangel_plus.mid")
+   (song_id 1020165)
+   (rank
+      (real_guitar 301)
+      (real_bass 235)
+   )
+   (real_guitar_tuning (-2 0 0 0 0 0)) ;
+   (real_bass_tuning (-2 0 0 0)) ;
+   ;(rb3_plus_author CatWithAMustache)
+)
